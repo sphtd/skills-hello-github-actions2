@@ -1,0 +1,13 @@
+name: test
+
+on:
+  push:
+    branches:
+    - main
+    - release/*
+jobs:
+  test-jobs:
+    runs-on: "ubuntu-slim"
+    steps:
+      - name: "twojastara"
+        run: echo "xd"
